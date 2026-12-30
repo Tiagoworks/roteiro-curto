@@ -4,7 +4,7 @@ Preencha os metadados antes da tabela. Exclua `[rubricas]` da contagem WPM (rubr
 
 ## Metadados de produção
 
-- **Título interno:** {{TÍTULO}}
+- **Título interno:** {{TITULO}}
 - **Plataforma:** {{Instagram Reels / TikTok / YouTube Shorts}}
 - **Modo visual:** {{Talking-Head | Dark/Faceless (SVG/IA, Blender 3D, Motion, Recortes)}}
 - **Duração / WPM / Orçamento:** {{15s a 180s}} | {{130 / 150 / 170 WPM}} | {{EX.: 65 a 75 palavras}}

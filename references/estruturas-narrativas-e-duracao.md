@@ -37,7 +37,7 @@ Regra central: **1 vídeo curto = 1 ideia central** com **micro-arco completo** 
 1. **Artist (Artista):** gera ângulo, exemplos concretos e Grand Payoff sem editar forma.
 2. **Architect (Arquiteto):** monta o esqueleto `[Setup -> Tension -> Payoff]` com tensão antes do payoff.
 3. **Writer (Escritor):** escreve em oralidade PT-BR (1 ideia por frase).
-4. **Editor (Editor):** corta jargão/muletas, ajusta ao WPM, válida 3 camadas e faz *Verbal Test*.
+4. **Editor (Editor):** corta jargão/muletas, ajusta ao WPM, valida 3 camadas e faz *Verbal Test*.
 
 ## 5. Escolha rápida da espinha narrativa
 

@@ -1,17 +1,15 @@
-# roteiros-de-video-curto
+# roteiro-curto
 
-Skill Agent multi-arquivo da suíte Tiagoworks para criação, adaptação, decupagem e auditoria de roteiros de vídeo curto vertical 9:16 (Instagram Reels, TikTok e YouTube Shorts) em português do Brasil. Otimizada para economia de janela de contexto (carregamento progressivo).
+Agent Skill multi-arquivo da suíte Tiagoworks para criação, adaptação, decupagem e auditoria de roteiros de vídeo curto vertical 9:16 (Instagram Reels, TikTok e YouTube Shorts) em português do Brasil.
 
-**Tipo:** Skill Agent (opera em etapas obrigatórias com gates de validação e carregamento progressivo de referências para economizar janela de contexto).
-
-**Idioma:** Português do Brasil (PT-BR).
+**Compactação e otimização de contexto:** esta skill usa carregamento progressivo sob demanda, mantendo o `SKILL.md` enxuto e abrindo referências apenas quando necessário, sem encher a janela de contexto.
 
 ## O que esta skill entrega
 
 - **Decupagem em 3 camadas:** fala oralizada PT-BR, texto na tela (safe zone) e direção visual/B-roll com áudio/SFX.
-- **Engenharia de Triple-Hook (1 a 3s):** alinhamento visual, verbal e texto na tela, payoff nas primeiras 8 palavras, 36 moldes PT-BR e matriz para Trial Reels.
+- **Engenharia de Triple-Hook (1 a 3s):** alinhamento visual, verbal e texto na tela, recompensa nas primeiras 8 palavras, 36 moldes PT-BR e matriz para Trial Reels.
 - **Arquiteturas de 15s a 3 min:** beat sheets segundo a segundo (`15s` a `180s`), predefinições preferenciais de **`30s` e `60s`** (`--target-seconds`), 7 estruturas por funil e **7 formatos** (incluindo **Dark/Faceless** com tags `[CENA CITADA]`, `[SVG/MOTION]`, `[BLENDER 3D]`, `[POP-UP/MSG]`).
-- **Oralidade, edição e loop infinito:** reescrita Escrito -> Falado PT-BR, pattern interrupts (`1.5 a 3s`, teto `4s`), cortes J/L, áudio/SFX e 5 técnicas de loop contínuo.
+- **Oralidade, edição e loop infinito:** reescrita Escrito -> Falado PT-BR, quebras de padrão (`1.5 a 3s`, teto `4s`), cortes J/L, áudio/SFX e 5 técnicas de loop contínuo.
 - **CTAs nativos e reaproveitamento:** modelos por objetivo, anti-spam de comentário-gatilho e método `1 para 3`.
 - **Validação determinística + Gate 95/100:** `scripts/script_check.py` (Python 3 stdlib) valida palavras, duração (`130/150/170 WPM`, `--target-seconds` `30` ou `60`), hook, beats estáticos, abertura fraca, clichês de IA e a trava **Anti-Slide Corporativo / Fala de Pessoa Real** antes da rubrica de `95/100`.
 
@@ -20,7 +18,7 @@ Skill Agent multi-arquivo da suíte Tiagoworks para criação, adaptação, decu
 Total: 16 arquivos (4 referências principais, 4 sub-referências em `references/sub/`, 3 templates, 1 script validador, `SKILL.md`, `README.md`, `LICENSE` e `.gitignore`).
 
 ```text
-roteiros-de-video-curto/
+roteiro-curto/
   SKILL.md
   README.md
   LICENSE
@@ -46,7 +44,7 @@ roteiros-de-video-curto/
 ## Fronteiras de escopo
 
 - **Use para:** roteiros filmáveis e Dark/Faceless de Reels, TikTok e Shorts, hooks de 3s, re-hooks, loops infinitos, decupagem em 3 camadas, adaptação de conteúdo longo e auditoria de retenção e fala.
-- **Não use para:** prompts de vídeo por IA (`prompts-para-geradores-de-video`), vídeos MP4 por código (`criar-videos-por-codigo`) ou carrosséis/stories estáticos (`conteudo-instagram-carrosseis-stories`).
+- **Não use para:** prompts de vídeo por IA (`video-prompts`), vídeos MP4 por código (`video-code`) ou carrosséis/stories estáticos (`insta-conteudo`).
 
 ## Como usar
 
